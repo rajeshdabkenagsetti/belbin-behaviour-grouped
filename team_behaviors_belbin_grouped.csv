@@ -1,0 +1,1001 @@
+Category,Behavior,Type,Team Role
+Communication,Encourages communication,Positive,Teamworker
+Communication,Supports communication,Positive,Co-ordinator
+Communication,Promotes communication,Positive,Shaper
+Communication,Provides communication,Positive,Teamworker
+Communication,Demonstrates communication,Positive,Co-ordinator
+Communication,Builds communication,Positive,Shaper
+Communication,Strengthens communication,Positive,Teamworker
+Communication,Fosters communication,Positive,Co-ordinator
+Communication,Brings communication,Positive,Shaper
+Communication,Ensures communication,Positive,Teamworker
+Communication,Encourages communication,Positive,Co-ordinator
+Communication,Supports communication,Positive,Shaper
+Communication,Promotes communication,Positive,Teamworker
+Communication,Provides communication,Positive,Co-ordinator
+Communication,Demonstrates communication,Positive,Shaper
+Communication,Builds communication,Positive,Teamworker
+Communication,Strengthens communication,Positive,Co-ordinator
+Communication,Fosters communication,Positive,Shaper
+Communication,Brings communication,Positive,Teamworker
+Communication,Ensures communication,Positive,Co-ordinator
+Communication,Encourages communication,Positive,Shaper
+Communication,Supports communication,Positive,Teamworker
+Communication,Promotes communication,Positive,Co-ordinator
+Communication,Provides communication,Positive,Shaper
+Communication,Demonstrates communication,Positive,Teamworker
+Communication,Builds communication,Positive,Co-ordinator
+Communication,Strengthens communication,Positive,Shaper
+Communication,Fosters communication,Positive,Teamworker
+Communication,Brings communication,Positive,Co-ordinator
+Communication,Ensures communication,Positive,Shaper
+Communication,Encourages communication,Positive,Teamworker
+Communication,Supports communication,Positive,Co-ordinator
+Communication,Promotes communication,Positive,Shaper
+Communication,Provides communication,Positive,Teamworker
+Communication,Demonstrates communication,Positive,Co-ordinator
+Communication,Builds communication,Positive,Shaper
+Communication,Strengthens communication,Positive,Teamworker
+Communication,Fosters communication,Positive,Co-ordinator
+Communication,Brings communication,Positive,Shaper
+Communication,Ensures communication,Positive,Teamworker
+Communication,Encourages communication,Positive,Co-ordinator
+Communication,Supports communication,Positive,Shaper
+Communication,Promotes communication,Positive,Teamworker
+Communication,Provides communication,Positive,Co-ordinator
+Communication,Demonstrates communication,Positive,Shaper
+Communication,Builds communication,Positive,Teamworker
+Communication,Strengthens communication,Positive,Co-ordinator
+Communication,Fosters communication,Positive,Shaper
+Communication,Brings communication,Positive,Teamworker
+Communication,Ensures communication,Positive,Co-ordinator
+Communication,Blocks communication,Negative,Teamworker
+Communication,Undermines communication,Negative,Co-ordinator
+Communication,Resists communication,Negative,Shaper
+Communication,Fails to communication,Negative,Teamworker
+Communication,Neglects communication,Negative,Co-ordinator
+Communication,Weakens communication,Negative,Shaper
+Communication,Dismisses communication,Negative,Teamworker
+Communication,Complicates communication,Negative,Co-ordinator
+Communication,Delays communication,Negative,Shaper
+Communication,Overcontrols communication,Negative,Teamworker
+Communication,Blocks communication,Negative,Co-ordinator
+Communication,Undermines communication,Negative,Shaper
+Communication,Resists communication,Negative,Teamworker
+Communication,Fails to communication,Negative,Co-ordinator
+Communication,Neglects communication,Negative,Shaper
+Communication,Weakens communication,Negative,Teamworker
+Communication,Dismisses communication,Negative,Co-ordinator
+Communication,Complicates communication,Negative,Shaper
+Communication,Delays communication,Negative,Teamworker
+Communication,Overcontrols communication,Negative,Co-ordinator
+Communication,Blocks communication,Negative,Shaper
+Communication,Undermines communication,Negative,Teamworker
+Communication,Resists communication,Negative,Co-ordinator
+Communication,Fails to communication,Negative,Shaper
+Communication,Neglects communication,Negative,Teamworker
+Communication,Weakens communication,Negative,Co-ordinator
+Communication,Dismisses communication,Negative,Shaper
+Communication,Complicates communication,Negative,Teamworker
+Communication,Delays communication,Negative,Co-ordinator
+Communication,Overcontrols communication,Negative,Shaper
+Communication,Blocks communication,Negative,Teamworker
+Communication,Undermines communication,Negative,Co-ordinator
+Communication,Resists communication,Negative,Shaper
+Communication,Fails to communication,Negative,Teamworker
+Communication,Neglects communication,Negative,Co-ordinator
+Communication,Weakens communication,Negative,Shaper
+Communication,Dismisses communication,Negative,Teamworker
+Communication,Complicates communication,Negative,Co-ordinator
+Communication,Delays communication,Negative,Shaper
+Communication,Overcontrols communication,Negative,Teamworker
+Communication,Blocks communication,Negative,Co-ordinator
+Communication,Undermines communication,Negative,Shaper
+Communication,Resists communication,Negative,Teamworker
+Communication,Fails to communication,Negative,Co-ordinator
+Communication,Neglects communication,Negative,Shaper
+Communication,Weakens communication,Negative,Teamworker
+Communication,Dismisses communication,Negative,Co-ordinator
+Communication,Complicates communication,Negative,Shaper
+Communication,Delays communication,Negative,Teamworker
+Communication,Overcontrols communication,Negative,Co-ordinator
+Collaboration,Encourages collaboration,Positive,Teamworker
+Collaboration,Supports collaboration,Positive,Resource Investigator
+Collaboration,Promotes collaboration,Positive,Co-ordinator
+Collaboration,Provides collaboration,Positive,Teamworker
+Collaboration,Demonstrates collaboration,Positive,Resource Investigator
+Collaboration,Builds collaboration,Positive,Co-ordinator
+Collaboration,Strengthens collaboration,Positive,Teamworker
+Collaboration,Fosters collaboration,Positive,Resource Investigator
+Collaboration,Brings collaboration,Positive,Co-ordinator
+Collaboration,Ensures collaboration,Positive,Teamworker
+Collaboration,Encourages collaboration,Positive,Resource Investigator
+Collaboration,Supports collaboration,Positive,Co-ordinator
+Collaboration,Promotes collaboration,Positive,Teamworker
+Collaboration,Provides collaboration,Positive,Resource Investigator
+Collaboration,Demonstrates collaboration,Positive,Co-ordinator
+Collaboration,Builds collaboration,Positive,Teamworker
+Collaboration,Strengthens collaboration,Positive,Resource Investigator
+Collaboration,Fosters collaboration,Positive,Co-ordinator
+Collaboration,Brings collaboration,Positive,Teamworker
+Collaboration,Ensures collaboration,Positive,Resource Investigator
+Collaboration,Encourages collaboration,Positive,Co-ordinator
+Collaboration,Supports collaboration,Positive,Teamworker
+Collaboration,Promotes collaboration,Positive,Resource Investigator
+Collaboration,Provides collaboration,Positive,Co-ordinator
+Collaboration,Demonstrates collaboration,Positive,Teamworker
+Collaboration,Builds collaboration,Positive,Resource Investigator
+Collaboration,Strengthens collaboration,Positive,Co-ordinator
+Collaboration,Fosters collaboration,Positive,Teamworker
+Collaboration,Brings collaboration,Positive,Resource Investigator
+Collaboration,Ensures collaboration,Positive,Co-ordinator
+Collaboration,Encourages collaboration,Positive,Teamworker
+Collaboration,Supports collaboration,Positive,Resource Investigator
+Collaboration,Promotes collaboration,Positive,Co-ordinator
+Collaboration,Provides collaboration,Positive,Teamworker
+Collaboration,Demonstrates collaboration,Positive,Resource Investigator
+Collaboration,Builds collaboration,Positive,Co-ordinator
+Collaboration,Strengthens collaboration,Positive,Teamworker
+Collaboration,Fosters collaboration,Positive,Resource Investigator
+Collaboration,Brings collaboration,Positive,Co-ordinator
+Collaboration,Ensures collaboration,Positive,Teamworker
+Collaboration,Encourages collaboration,Positive,Resource Investigator
+Collaboration,Supports collaboration,Positive,Co-ordinator
+Collaboration,Promotes collaboration,Positive,Teamworker
+Collaboration,Provides collaboration,Positive,Resource Investigator
+Collaboration,Demonstrates collaboration,Positive,Co-ordinator
+Collaboration,Builds collaboration,Positive,Teamworker
+Collaboration,Strengthens collaboration,Positive,Resource Investigator
+Collaboration,Fosters collaboration,Positive,Co-ordinator
+Collaboration,Brings collaboration,Positive,Teamworker
+Collaboration,Ensures collaboration,Positive,Resource Investigator
+Collaboration,Blocks collaboration,Negative,Teamworker
+Collaboration,Undermines collaboration,Negative,Resource Investigator
+Collaboration,Resists collaboration,Negative,Co-ordinator
+Collaboration,Fails to collaboration,Negative,Teamworker
+Collaboration,Neglects collaboration,Negative,Resource Investigator
+Collaboration,Weakens collaboration,Negative,Co-ordinator
+Collaboration,Dismisses collaboration,Negative,Teamworker
+Collaboration,Complicates collaboration,Negative,Resource Investigator
+Collaboration,Delays collaboration,Negative,Co-ordinator
+Collaboration,Overcontrols collaboration,Negative,Teamworker
+Collaboration,Blocks collaboration,Negative,Resource Investigator
+Collaboration,Undermines collaboration,Negative,Co-ordinator
+Collaboration,Resists collaboration,Negative,Teamworker
+Collaboration,Fails to collaboration,Negative,Resource Investigator
+Collaboration,Neglects collaboration,Negative,Co-ordinator
+Collaboration,Weakens collaboration,Negative,Teamworker
+Collaboration,Dismisses collaboration,Negative,Resource Investigator
+Collaboration,Complicates collaboration,Negative,Co-ordinator
+Collaboration,Delays collaboration,Negative,Teamworker
+Collaboration,Overcontrols collaboration,Negative,Resource Investigator
+Collaboration,Blocks collaboration,Negative,Co-ordinator
+Collaboration,Undermines collaboration,Negative,Teamworker
+Collaboration,Resists collaboration,Negative,Resource Investigator
+Collaboration,Fails to collaboration,Negative,Co-ordinator
+Collaboration,Neglects collaboration,Negative,Teamworker
+Collaboration,Weakens collaboration,Negative,Resource Investigator
+Collaboration,Dismisses collaboration,Negative,Co-ordinator
+Collaboration,Complicates collaboration,Negative,Teamworker
+Collaboration,Delays collaboration,Negative,Resource Investigator
+Collaboration,Overcontrols collaboration,Negative,Co-ordinator
+Collaboration,Blocks collaboration,Negative,Teamworker
+Collaboration,Undermines collaboration,Negative,Resource Investigator
+Collaboration,Resists collaboration,Negative,Co-ordinator
+Collaboration,Fails to collaboration,Negative,Teamworker
+Collaboration,Neglects collaboration,Negative,Resource Investigator
+Collaboration,Weakens collaboration,Negative,Co-ordinator
+Collaboration,Dismisses collaboration,Negative,Teamworker
+Collaboration,Complicates collaboration,Negative,Resource Investigator
+Collaboration,Delays collaboration,Negative,Co-ordinator
+Collaboration,Overcontrols collaboration,Negative,Teamworker
+Collaboration,Blocks collaboration,Negative,Resource Investigator
+Collaboration,Undermines collaboration,Negative,Co-ordinator
+Collaboration,Resists collaboration,Negative,Teamworker
+Collaboration,Fails to collaboration,Negative,Resource Investigator
+Collaboration,Neglects collaboration,Negative,Co-ordinator
+Collaboration,Weakens collaboration,Negative,Teamworker
+Collaboration,Dismisses collaboration,Negative,Resource Investigator
+Collaboration,Complicates collaboration,Negative,Co-ordinator
+Collaboration,Delays collaboration,Negative,Teamworker
+Collaboration,Overcontrols collaboration,Negative,Resource Investigator
+Decision Making,Encourages decision making,Positive,Monitor Evaluator
+Decision Making,Supports decision making,Positive,Co-ordinator
+Decision Making,Promotes decision making,Positive,Shaper
+Decision Making,Provides decision making,Positive,Monitor Evaluator
+Decision Making,Demonstrates decision making,Positive,Co-ordinator
+Decision Making,Builds decision making,Positive,Shaper
+Decision Making,Strengthens decision making,Positive,Monitor Evaluator
+Decision Making,Fosters decision making,Positive,Co-ordinator
+Decision Making,Brings decision making,Positive,Shaper
+Decision Making,Ensures decision making,Positive,Monitor Evaluator
+Decision Making,Encourages decision making,Positive,Co-ordinator
+Decision Making,Supports decision making,Positive,Shaper
+Decision Making,Promotes decision making,Positive,Monitor Evaluator
+Decision Making,Provides decision making,Positive,Co-ordinator
+Decision Making,Demonstrates decision making,Positive,Shaper
+Decision Making,Builds decision making,Positive,Monitor Evaluator
+Decision Making,Strengthens decision making,Positive,Co-ordinator
+Decision Making,Fosters decision making,Positive,Shaper
+Decision Making,Brings decision making,Positive,Monitor Evaluator
+Decision Making,Ensures decision making,Positive,Co-ordinator
+Decision Making,Encourages decision making,Positive,Shaper
+Decision Making,Supports decision making,Positive,Monitor Evaluator
+Decision Making,Promotes decision making,Positive,Co-ordinator
+Decision Making,Provides decision making,Positive,Shaper
+Decision Making,Demonstrates decision making,Positive,Monitor Evaluator
+Decision Making,Builds decision making,Positive,Co-ordinator
+Decision Making,Strengthens decision making,Positive,Shaper
+Decision Making,Fosters decision making,Positive,Monitor Evaluator
+Decision Making,Brings decision making,Positive,Co-ordinator
+Decision Making,Ensures decision making,Positive,Shaper
+Decision Making,Encourages decision making,Positive,Monitor Evaluator
+Decision Making,Supports decision making,Positive,Co-ordinator
+Decision Making,Promotes decision making,Positive,Shaper
+Decision Making,Provides decision making,Positive,Monitor Evaluator
+Decision Making,Demonstrates decision making,Positive,Co-ordinator
+Decision Making,Builds decision making,Positive,Shaper
+Decision Making,Strengthens decision making,Positive,Monitor Evaluator
+Decision Making,Fosters decision making,Positive,Co-ordinator
+Decision Making,Brings decision making,Positive,Shaper
+Decision Making,Ensures decision making,Positive,Monitor Evaluator
+Decision Making,Encourages decision making,Positive,Co-ordinator
+Decision Making,Supports decision making,Positive,Shaper
+Decision Making,Promotes decision making,Positive,Monitor Evaluator
+Decision Making,Provides decision making,Positive,Co-ordinator
+Decision Making,Demonstrates decision making,Positive,Shaper
+Decision Making,Builds decision making,Positive,Monitor Evaluator
+Decision Making,Strengthens decision making,Positive,Co-ordinator
+Decision Making,Fosters decision making,Positive,Shaper
+Decision Making,Brings decision making,Positive,Monitor Evaluator
+Decision Making,Ensures decision making,Positive,Co-ordinator
+Decision Making,Blocks decision making,Negative,Monitor Evaluator
+Decision Making,Undermines decision making,Negative,Co-ordinator
+Decision Making,Resists decision making,Negative,Shaper
+Decision Making,Fails to decision making,Negative,Monitor Evaluator
+Decision Making,Neglects decision making,Negative,Co-ordinator
+Decision Making,Weakens decision making,Negative,Shaper
+Decision Making,Dismisses decision making,Negative,Monitor Evaluator
+Decision Making,Complicates decision making,Negative,Co-ordinator
+Decision Making,Delays decision making,Negative,Shaper
+Decision Making,Overcontrols decision making,Negative,Monitor Evaluator
+Decision Making,Blocks decision making,Negative,Co-ordinator
+Decision Making,Undermines decision making,Negative,Shaper
+Decision Making,Resists decision making,Negative,Monitor Evaluator
+Decision Making,Fails to decision making,Negative,Co-ordinator
+Decision Making,Neglects decision making,Negative,Shaper
+Decision Making,Weakens decision making,Negative,Monitor Evaluator
+Decision Making,Dismisses decision making,Negative,Co-ordinator
+Decision Making,Complicates decision making,Negative,Shaper
+Decision Making,Delays decision making,Negative,Monitor Evaluator
+Decision Making,Overcontrols decision making,Negative,Co-ordinator
+Decision Making,Blocks decision making,Negative,Shaper
+Decision Making,Undermines decision making,Negative,Monitor Evaluator
+Decision Making,Resists decision making,Negative,Co-ordinator
+Decision Making,Fails to decision making,Negative,Shaper
+Decision Making,Neglects decision making,Negative,Monitor Evaluator
+Decision Making,Weakens decision making,Negative,Co-ordinator
+Decision Making,Dismisses decision making,Negative,Shaper
+Decision Making,Complicates decision making,Negative,Monitor Evaluator
+Decision Making,Delays decision making,Negative,Co-ordinator
+Decision Making,Overcontrols decision making,Negative,Shaper
+Decision Making,Blocks decision making,Negative,Monitor Evaluator
+Decision Making,Undermines decision making,Negative,Co-ordinator
+Decision Making,Resists decision making,Negative,Shaper
+Decision Making,Fails to decision making,Negative,Monitor Evaluator
+Decision Making,Neglects decision making,Negative,Co-ordinator
+Decision Making,Weakens decision making,Negative,Shaper
+Decision Making,Dismisses decision making,Negative,Monitor Evaluator
+Decision Making,Complicates decision making,Negative,Co-ordinator
+Decision Making,Delays decision making,Negative,Shaper
+Decision Making,Overcontrols decision making,Negative,Monitor Evaluator
+Decision Making,Blocks decision making,Negative,Co-ordinator
+Decision Making,Undermines decision making,Negative,Shaper
+Decision Making,Resists decision making,Negative,Monitor Evaluator
+Decision Making,Fails to decision making,Negative,Co-ordinator
+Decision Making,Neglects decision making,Negative,Shaper
+Decision Making,Weakens decision making,Negative,Monitor Evaluator
+Decision Making,Dismisses decision making,Negative,Co-ordinator
+Decision Making,Complicates decision making,Negative,Shaper
+Decision Making,Delays decision making,Negative,Monitor Evaluator
+Decision Making,Overcontrols decision making,Negative,Co-ordinator
+Problem Solving & Creativity,Encourages problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Supports problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Promotes problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Provides problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Demonstrates problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Builds problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Strengthens problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Fosters problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Brings problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Ensures problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Encourages problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Supports problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Promotes problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Provides problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Demonstrates problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Builds problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Strengthens problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Fosters problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Brings problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Ensures problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Encourages problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Supports problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Promotes problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Provides problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Demonstrates problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Builds problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Strengthens problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Fosters problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Brings problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Ensures problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Encourages problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Supports problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Promotes problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Provides problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Demonstrates problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Builds problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Strengthens problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Fosters problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Brings problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Ensures problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Encourages problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Supports problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Promotes problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Provides problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Demonstrates problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Builds problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Strengthens problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Fosters problem solving & creativity,Positive,Monitor Evaluator
+Problem Solving & Creativity,Brings problem solving & creativity,Positive,Plant
+Problem Solving & Creativity,Ensures problem solving & creativity,Positive,Specialist
+Problem Solving & Creativity,Blocks problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Undermines problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Resists problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Fails to problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Neglects problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Weakens problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Dismisses problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Complicates problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Delays problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Overcontrols problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Blocks problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Undermines problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Resists problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Fails to problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Neglects problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Weakens problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Dismisses problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Complicates problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Delays problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Overcontrols problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Blocks problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Undermines problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Resists problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Fails to problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Neglects problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Weakens problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Dismisses problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Complicates problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Delays problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Overcontrols problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Blocks problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Undermines problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Resists problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Fails to problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Neglects problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Weakens problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Dismisses problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Complicates problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Delays problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Overcontrols problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Blocks problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Undermines problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Resists problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Fails to problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Neglects problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Weakens problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Dismisses problem solving & creativity,Negative,Specialist
+Problem Solving & Creativity,Complicates problem solving & creativity,Negative,Monitor Evaluator
+Problem Solving & Creativity,Delays problem solving & creativity,Negative,Plant
+Problem Solving & Creativity,Overcontrols problem solving & creativity,Negative,Specialist
+Leadership & Direction,Encourages leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Supports leadership & direction,Positive,Shaper
+Leadership & Direction,Promotes leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Provides leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Demonstrates leadership & direction,Positive,Shaper
+Leadership & Direction,Builds leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Strengthens leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Fosters leadership & direction,Positive,Shaper
+Leadership & Direction,Brings leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Ensures leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Encourages leadership & direction,Positive,Shaper
+Leadership & Direction,Supports leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Promotes leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Provides leadership & direction,Positive,Shaper
+Leadership & Direction,Demonstrates leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Builds leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Strengthens leadership & direction,Positive,Shaper
+Leadership & Direction,Fosters leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Brings leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Ensures leadership & direction,Positive,Shaper
+Leadership & Direction,Encourages leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Supports leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Promotes leadership & direction,Positive,Shaper
+Leadership & Direction,Provides leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Demonstrates leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Builds leadership & direction,Positive,Shaper
+Leadership & Direction,Strengthens leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Fosters leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Brings leadership & direction,Positive,Shaper
+Leadership & Direction,Ensures leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Encourages leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Supports leadership & direction,Positive,Shaper
+Leadership & Direction,Promotes leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Provides leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Demonstrates leadership & direction,Positive,Shaper
+Leadership & Direction,Builds leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Strengthens leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Fosters leadership & direction,Positive,Shaper
+Leadership & Direction,Brings leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Ensures leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Encourages leadership & direction,Positive,Shaper
+Leadership & Direction,Supports leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Promotes leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Provides leadership & direction,Positive,Shaper
+Leadership & Direction,Demonstrates leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Builds leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Strengthens leadership & direction,Positive,Shaper
+Leadership & Direction,Fosters leadership & direction,Positive,Resource Investigator
+Leadership & Direction,Brings leadership & direction,Positive,Co-ordinator
+Leadership & Direction,Ensures leadership & direction,Positive,Shaper
+Leadership & Direction,Blocks leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Undermines leadership & direction,Negative,Shaper
+Leadership & Direction,Resists leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Fails to leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Neglects leadership & direction,Negative,Shaper
+Leadership & Direction,Weakens leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Dismisses leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Complicates leadership & direction,Negative,Shaper
+Leadership & Direction,Delays leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Overcontrols leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Blocks leadership & direction,Negative,Shaper
+Leadership & Direction,Undermines leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Resists leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Fails to leadership & direction,Negative,Shaper
+Leadership & Direction,Neglects leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Weakens leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Dismisses leadership & direction,Negative,Shaper
+Leadership & Direction,Complicates leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Delays leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Overcontrols leadership & direction,Negative,Shaper
+Leadership & Direction,Blocks leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Undermines leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Resists leadership & direction,Negative,Shaper
+Leadership & Direction,Fails to leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Neglects leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Weakens leadership & direction,Negative,Shaper
+Leadership & Direction,Dismisses leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Complicates leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Delays leadership & direction,Negative,Shaper
+Leadership & Direction,Overcontrols leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Blocks leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Undermines leadership & direction,Negative,Shaper
+Leadership & Direction,Resists leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Fails to leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Neglects leadership & direction,Negative,Shaper
+Leadership & Direction,Weakens leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Dismisses leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Complicates leadership & direction,Negative,Shaper
+Leadership & Direction,Delays leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Overcontrols leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Blocks leadership & direction,Negative,Shaper
+Leadership & Direction,Undermines leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Resists leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Fails to leadership & direction,Negative,Shaper
+Leadership & Direction,Neglects leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Weakens leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Dismisses leadership & direction,Negative,Shaper
+Leadership & Direction,Complicates leadership & direction,Negative,Resource Investigator
+Leadership & Direction,Delays leadership & direction,Negative,Co-ordinator
+Leadership & Direction,Overcontrols leadership & direction,Negative,Shaper
+Motivation & Drive,Encourages motivation & drive,Positive,Shaper
+Motivation & Drive,Supports motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Promotes motivation & drive,Positive,Teamworker
+Motivation & Drive,Provides motivation & drive,Positive,Shaper
+Motivation & Drive,Demonstrates motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Builds motivation & drive,Positive,Teamworker
+Motivation & Drive,Strengthens motivation & drive,Positive,Shaper
+Motivation & Drive,Fosters motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Brings motivation & drive,Positive,Teamworker
+Motivation & Drive,Ensures motivation & drive,Positive,Shaper
+Motivation & Drive,Encourages motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Supports motivation & drive,Positive,Teamworker
+Motivation & Drive,Promotes motivation & drive,Positive,Shaper
+Motivation & Drive,Provides motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Demonstrates motivation & drive,Positive,Teamworker
+Motivation & Drive,Builds motivation & drive,Positive,Shaper
+Motivation & Drive,Strengthens motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Fosters motivation & drive,Positive,Teamworker
+Motivation & Drive,Brings motivation & drive,Positive,Shaper
+Motivation & Drive,Ensures motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Encourages motivation & drive,Positive,Teamworker
+Motivation & Drive,Supports motivation & drive,Positive,Shaper
+Motivation & Drive,Promotes motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Provides motivation & drive,Positive,Teamworker
+Motivation & Drive,Demonstrates motivation & drive,Positive,Shaper
+Motivation & Drive,Builds motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Strengthens motivation & drive,Positive,Teamworker
+Motivation & Drive,Fosters motivation & drive,Positive,Shaper
+Motivation & Drive,Brings motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Ensures motivation & drive,Positive,Teamworker
+Motivation & Drive,Encourages motivation & drive,Positive,Shaper
+Motivation & Drive,Supports motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Promotes motivation & drive,Positive,Teamworker
+Motivation & Drive,Provides motivation & drive,Positive,Shaper
+Motivation & Drive,Demonstrates motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Builds motivation & drive,Positive,Teamworker
+Motivation & Drive,Strengthens motivation & drive,Positive,Shaper
+Motivation & Drive,Fosters motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Brings motivation & drive,Positive,Teamworker
+Motivation & Drive,Ensures motivation & drive,Positive,Shaper
+Motivation & Drive,Encourages motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Supports motivation & drive,Positive,Teamworker
+Motivation & Drive,Promotes motivation & drive,Positive,Shaper
+Motivation & Drive,Provides motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Demonstrates motivation & drive,Positive,Teamworker
+Motivation & Drive,Builds motivation & drive,Positive,Shaper
+Motivation & Drive,Strengthens motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Fosters motivation & drive,Positive,Teamworker
+Motivation & Drive,Brings motivation & drive,Positive,Shaper
+Motivation & Drive,Ensures motivation & drive,Positive,Resource Investigator
+Motivation & Drive,Blocks motivation & drive,Negative,Shaper
+Motivation & Drive,Undermines motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Resists motivation & drive,Negative,Teamworker
+Motivation & Drive,Fails to motivation & drive,Negative,Shaper
+Motivation & Drive,Neglects motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Weakens motivation & drive,Negative,Teamworker
+Motivation & Drive,Dismisses motivation & drive,Negative,Shaper
+Motivation & Drive,Complicates motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Delays motivation & drive,Negative,Teamworker
+Motivation & Drive,Overcontrols motivation & drive,Negative,Shaper
+Motivation & Drive,Blocks motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Undermines motivation & drive,Negative,Teamworker
+Motivation & Drive,Resists motivation & drive,Negative,Shaper
+Motivation & Drive,Fails to motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Neglects motivation & drive,Negative,Teamworker
+Motivation & Drive,Weakens motivation & drive,Negative,Shaper
+Motivation & Drive,Dismisses motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Complicates motivation & drive,Negative,Teamworker
+Motivation & Drive,Delays motivation & drive,Negative,Shaper
+Motivation & Drive,Overcontrols motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Blocks motivation & drive,Negative,Teamworker
+Motivation & Drive,Undermines motivation & drive,Negative,Shaper
+Motivation & Drive,Resists motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Fails to motivation & drive,Negative,Teamworker
+Motivation & Drive,Neglects motivation & drive,Negative,Shaper
+Motivation & Drive,Weakens motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Dismisses motivation & drive,Negative,Teamworker
+Motivation & Drive,Complicates motivation & drive,Negative,Shaper
+Motivation & Drive,Delays motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Overcontrols motivation & drive,Negative,Teamworker
+Motivation & Drive,Blocks motivation & drive,Negative,Shaper
+Motivation & Drive,Undermines motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Resists motivation & drive,Negative,Teamworker
+Motivation & Drive,Fails to motivation & drive,Negative,Shaper
+Motivation & Drive,Neglects motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Weakens motivation & drive,Negative,Teamworker
+Motivation & Drive,Dismisses motivation & drive,Negative,Shaper
+Motivation & Drive,Complicates motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Delays motivation & drive,Negative,Teamworker
+Motivation & Drive,Overcontrols motivation & drive,Negative,Shaper
+Motivation & Drive,Blocks motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Undermines motivation & drive,Negative,Teamworker
+Motivation & Drive,Resists motivation & drive,Negative,Shaper
+Motivation & Drive,Fails to motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Neglects motivation & drive,Negative,Teamworker
+Motivation & Drive,Weakens motivation & drive,Negative,Shaper
+Motivation & Drive,Dismisses motivation & drive,Negative,Resource Investigator
+Motivation & Drive,Complicates motivation & drive,Negative,Teamworker
+Motivation & Drive,Delays motivation & drive,Negative,Shaper
+Motivation & Drive,Overcontrols motivation & drive,Negative,Resource Investigator
+Adaptability & Flexibility,Encourages adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Supports adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Promotes adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Provides adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Demonstrates adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Builds adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Strengthens adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Fosters adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Brings adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Ensures adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Encourages adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Supports adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Promotes adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Provides adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Demonstrates adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Builds adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Strengthens adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Fosters adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Brings adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Ensures adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Encourages adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Supports adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Promotes adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Provides adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Demonstrates adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Builds adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Strengthens adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Fosters adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Brings adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Ensures adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Encourages adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Supports adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Promotes adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Provides adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Demonstrates adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Builds adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Strengthens adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Fosters adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Brings adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Ensures adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Encourages adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Supports adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Promotes adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Provides adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Demonstrates adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Builds adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Strengthens adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Fosters adaptability & flexibility,Positive,Teamworker
+Adaptability & Flexibility,Brings adaptability & flexibility,Positive,Implementer
+Adaptability & Flexibility,Ensures adaptability & flexibility,Positive,Resource Investigator
+Adaptability & Flexibility,Blocks adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Undermines adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Resists adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Fails to adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Neglects adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Weakens adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Dismisses adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Complicates adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Delays adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Overcontrols adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Blocks adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Undermines adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Resists adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Fails to adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Neglects adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Weakens adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Dismisses adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Complicates adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Delays adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Overcontrols adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Blocks adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Undermines adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Resists adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Fails to adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Neglects adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Weakens adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Dismisses adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Complicates adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Delays adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Overcontrols adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Blocks adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Undermines adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Resists adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Fails to adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Neglects adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Weakens adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Dismisses adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Complicates adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Delays adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Overcontrols adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Blocks adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Undermines adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Resists adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Fails to adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Neglects adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Weakens adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Dismisses adaptability & flexibility,Negative,Resource Investigator
+Adaptability & Flexibility,Complicates adaptability & flexibility,Negative,Teamworker
+Adaptability & Flexibility,Delays adaptability & flexibility,Negative,Implementer
+Adaptability & Flexibility,Overcontrols adaptability & flexibility,Negative,Resource Investigator
+Execution & Delivery,Encourages execution & delivery,Positive,Implementer
+Execution & Delivery,Supports execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Promotes execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Provides execution & delivery,Positive,Implementer
+Execution & Delivery,Demonstrates execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Builds execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Strengthens execution & delivery,Positive,Implementer
+Execution & Delivery,Fosters execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Brings execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Ensures execution & delivery,Positive,Implementer
+Execution & Delivery,Encourages execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Supports execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Promotes execution & delivery,Positive,Implementer
+Execution & Delivery,Provides execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Demonstrates execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Builds execution & delivery,Positive,Implementer
+Execution & Delivery,Strengthens execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Fosters execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Brings execution & delivery,Positive,Implementer
+Execution & Delivery,Ensures execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Encourages execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Supports execution & delivery,Positive,Implementer
+Execution & Delivery,Promotes execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Provides execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Demonstrates execution & delivery,Positive,Implementer
+Execution & Delivery,Builds execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Strengthens execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Fosters execution & delivery,Positive,Implementer
+Execution & Delivery,Brings execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Ensures execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Encourages execution & delivery,Positive,Implementer
+Execution & Delivery,Supports execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Promotes execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Provides execution & delivery,Positive,Implementer
+Execution & Delivery,Demonstrates execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Builds execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Strengthens execution & delivery,Positive,Implementer
+Execution & Delivery,Fosters execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Brings execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Ensures execution & delivery,Positive,Implementer
+Execution & Delivery,Encourages execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Supports execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Promotes execution & delivery,Positive,Implementer
+Execution & Delivery,Provides execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Demonstrates execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Builds execution & delivery,Positive,Implementer
+Execution & Delivery,Strengthens execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Fosters execution & delivery,Positive,Co-ordinator
+Execution & Delivery,Brings execution & delivery,Positive,Implementer
+Execution & Delivery,Ensures execution & delivery,Positive,Completer-Finisher
+Execution & Delivery,Blocks execution & delivery,Negative,Implementer
+Execution & Delivery,Undermines execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Resists execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Fails to execution & delivery,Negative,Implementer
+Execution & Delivery,Neglects execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Weakens execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Dismisses execution & delivery,Negative,Implementer
+Execution & Delivery,Complicates execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Delays execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Overcontrols execution & delivery,Negative,Implementer
+Execution & Delivery,Blocks execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Undermines execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Resists execution & delivery,Negative,Implementer
+Execution & Delivery,Fails to execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Neglects execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Weakens execution & delivery,Negative,Implementer
+Execution & Delivery,Dismisses execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Complicates execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Delays execution & delivery,Negative,Implementer
+Execution & Delivery,Overcontrols execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Blocks execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Undermines execution & delivery,Negative,Implementer
+Execution & Delivery,Resists execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Fails to execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Neglects execution & delivery,Negative,Implementer
+Execution & Delivery,Weakens execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Dismisses execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Complicates execution & delivery,Negative,Implementer
+Execution & Delivery,Delays execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Overcontrols execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Blocks execution & delivery,Negative,Implementer
+Execution & Delivery,Undermines execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Resists execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Fails to execution & delivery,Negative,Implementer
+Execution & Delivery,Neglects execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Weakens execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Dismisses execution & delivery,Negative,Implementer
+Execution & Delivery,Complicates execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Delays execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Overcontrols execution & delivery,Negative,Implementer
+Execution & Delivery,Blocks execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Undermines execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Resists execution & delivery,Negative,Implementer
+Execution & Delivery,Fails to execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Neglects execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Weakens execution & delivery,Negative,Implementer
+Execution & Delivery,Dismisses execution & delivery,Negative,Completer-Finisher
+Execution & Delivery,Complicates execution & delivery,Negative,Co-ordinator
+Execution & Delivery,Delays execution & delivery,Negative,Implementer
+Execution & Delivery,Overcontrols execution & delivery,Negative,Completer-Finisher
+Quality & Detail,Encourages quality & detail,Positive,Completer-Finisher
+Quality & Detail,Supports quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Promotes quality & detail,Positive,Implementer
+Quality & Detail,Provides quality & detail,Positive,Completer-Finisher
+Quality & Detail,Demonstrates quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Builds quality & detail,Positive,Implementer
+Quality & Detail,Strengthens quality & detail,Positive,Completer-Finisher
+Quality & Detail,Fosters quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Brings quality & detail,Positive,Implementer
+Quality & Detail,Ensures quality & detail,Positive,Completer-Finisher
+Quality & Detail,Encourages quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Supports quality & detail,Positive,Implementer
+Quality & Detail,Promotes quality & detail,Positive,Completer-Finisher
+Quality & Detail,Provides quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Demonstrates quality & detail,Positive,Implementer
+Quality & Detail,Builds quality & detail,Positive,Completer-Finisher
+Quality & Detail,Strengthens quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Fosters quality & detail,Positive,Implementer
+Quality & Detail,Brings quality & detail,Positive,Completer-Finisher
+Quality & Detail,Ensures quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Encourages quality & detail,Positive,Implementer
+Quality & Detail,Supports quality & detail,Positive,Completer-Finisher
+Quality & Detail,Promotes quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Provides quality & detail,Positive,Implementer
+Quality & Detail,Demonstrates quality & detail,Positive,Completer-Finisher
+Quality & Detail,Builds quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Strengthens quality & detail,Positive,Implementer
+Quality & Detail,Fosters quality & detail,Positive,Completer-Finisher
+Quality & Detail,Brings quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Ensures quality & detail,Positive,Implementer
+Quality & Detail,Encourages quality & detail,Positive,Completer-Finisher
+Quality & Detail,Supports quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Promotes quality & detail,Positive,Implementer
+Quality & Detail,Provides quality & detail,Positive,Completer-Finisher
+Quality & Detail,Demonstrates quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Builds quality & detail,Positive,Implementer
+Quality & Detail,Strengthens quality & detail,Positive,Completer-Finisher
+Quality & Detail,Fosters quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Brings quality & detail,Positive,Implementer
+Quality & Detail,Ensures quality & detail,Positive,Completer-Finisher
+Quality & Detail,Encourages quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Supports quality & detail,Positive,Implementer
+Quality & Detail,Promotes quality & detail,Positive,Completer-Finisher
+Quality & Detail,Provides quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Demonstrates quality & detail,Positive,Implementer
+Quality & Detail,Builds quality & detail,Positive,Completer-Finisher
+Quality & Detail,Strengthens quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Fosters quality & detail,Positive,Implementer
+Quality & Detail,Brings quality & detail,Positive,Completer-Finisher
+Quality & Detail,Ensures quality & detail,Positive,Monitor Evaluator
+Quality & Detail,Blocks quality & detail,Negative,Completer-Finisher
+Quality & Detail,Undermines quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Resists quality & detail,Negative,Implementer
+Quality & Detail,Fails to quality & detail,Negative,Completer-Finisher
+Quality & Detail,Neglects quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Weakens quality & detail,Negative,Implementer
+Quality & Detail,Dismisses quality & detail,Negative,Completer-Finisher
+Quality & Detail,Complicates quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Delays quality & detail,Negative,Implementer
+Quality & Detail,Overcontrols quality & detail,Negative,Completer-Finisher
+Quality & Detail,Blocks quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Undermines quality & detail,Negative,Implementer
+Quality & Detail,Resists quality & detail,Negative,Completer-Finisher
+Quality & Detail,Fails to quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Neglects quality & detail,Negative,Implementer
+Quality & Detail,Weakens quality & detail,Negative,Completer-Finisher
+Quality & Detail,Dismisses quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Complicates quality & detail,Negative,Implementer
+Quality & Detail,Delays quality & detail,Negative,Completer-Finisher
+Quality & Detail,Overcontrols quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Blocks quality & detail,Negative,Implementer
+Quality & Detail,Undermines quality & detail,Negative,Completer-Finisher
+Quality & Detail,Resists quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Fails to quality & detail,Negative,Implementer
+Quality & Detail,Neglects quality & detail,Negative,Completer-Finisher
+Quality & Detail,Weakens quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Dismisses quality & detail,Negative,Implementer
+Quality & Detail,Complicates quality & detail,Negative,Completer-Finisher
+Quality & Detail,Delays quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Overcontrols quality & detail,Negative,Implementer
+Quality & Detail,Blocks quality & detail,Negative,Completer-Finisher
+Quality & Detail,Undermines quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Resists quality & detail,Negative,Implementer
+Quality & Detail,Fails to quality & detail,Negative,Completer-Finisher
+Quality & Detail,Neglects quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Weakens quality & detail,Negative,Implementer
+Quality & Detail,Dismisses quality & detail,Negative,Completer-Finisher
+Quality & Detail,Complicates quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Delays quality & detail,Negative,Implementer
+Quality & Detail,Overcontrols quality & detail,Negative,Completer-Finisher
+Quality & Detail,Blocks quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Undermines quality & detail,Negative,Implementer
+Quality & Detail,Resists quality & detail,Negative,Completer-Finisher
+Quality & Detail,Fails to quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Neglects quality & detail,Negative,Implementer
+Quality & Detail,Weakens quality & detail,Negative,Completer-Finisher
+Quality & Detail,Dismisses quality & detail,Negative,Monitor Evaluator
+Quality & Detail,Complicates quality & detail,Negative,Implementer
+Quality & Detail,Delays quality & detail,Negative,Completer-Finisher
+Quality & Detail,Overcontrols quality & detail,Negative,Monitor Evaluator
+Knowledge & Expertise,Encourages knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Supports knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Promotes knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Provides knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Demonstrates knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Builds knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Strengthens knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Fosters knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Brings knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Ensures knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Encourages knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Supports knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Promotes knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Provides knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Demonstrates knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Builds knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Strengthens knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Fosters knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Brings knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Ensures knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Encourages knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Supports knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Promotes knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Provides knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Demonstrates knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Builds knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Strengthens knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Fosters knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Brings knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Ensures knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Encourages knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Supports knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Promotes knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Provides knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Demonstrates knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Builds knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Strengthens knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Fosters knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Brings knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Ensures knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Encourages knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Supports knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Promotes knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Provides knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Demonstrates knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Builds knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Strengthens knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Fosters knowledge & expertise,Positive,Monitor Evaluator
+Knowledge & Expertise,Brings knowledge & expertise,Positive,Specialist
+Knowledge & Expertise,Ensures knowledge & expertise,Positive,Plant
+Knowledge & Expertise,Blocks knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Undermines knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Resists knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Fails to knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Neglects knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Weakens knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Dismisses knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Complicates knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Delays knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Overcontrols knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Blocks knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Undermines knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Resists knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Fails to knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Neglects knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Weakens knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Dismisses knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Complicates knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Delays knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Overcontrols knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Blocks knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Undermines knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Resists knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Fails to knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Neglects knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Weakens knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Dismisses knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Complicates knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Delays knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Overcontrols knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Blocks knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Undermines knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Resists knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Fails to knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Neglects knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Weakens knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Dismisses knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Complicates knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Delays knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Overcontrols knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Blocks knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Undermines knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Resists knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Fails to knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Neglects knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Weakens knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Dismisses knowledge & expertise,Negative,Plant
+Knowledge & Expertise,Complicates knowledge & expertise,Negative,Monitor Evaluator
+Knowledge & Expertise,Delays knowledge & expertise,Negative,Specialist
+Knowledge & Expertise,Overcontrols knowledge & expertise,Negative,Plant
